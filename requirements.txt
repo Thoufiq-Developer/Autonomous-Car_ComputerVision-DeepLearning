@@ -1,0 +1,9 @@
+opencv-contrib-python
+numpy
+matplotlib
+tensorflow==2.19.0
+keras==3.10.0
+python-engineio==3.13.2
+python-socketio==4.6.1
+Flask
+eventlet
