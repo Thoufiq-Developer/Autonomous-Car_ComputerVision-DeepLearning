@@ -20,23 +20,17 @@ This project implements an end-to-end deep learning model that predicts steering
 
  📁 Project Structure
 
-self-driving-car/
-│
-├── model/
-│ └── NeuroCar.h5 -Trained model file
-├── data -  Folder for collected images
-├── driving.py  Main script to run the car model
-├── utils.py - Helper functions for preprocessing & augmentation
-├── requirements.txt -Python dependencies
-└── README.md
-
+self-driving-car
+──> model
+──> NeuroCar.h5 -Trained model file
+──> data -  Folder for collected images
+──> driving.py  Main script to run the car model
+──> utils.py - Helper functions for preprocessing & augmentation
+──> requirements.txt -Python dependencies
+──> README.md
 
 📚 References
-Bojarski, M. et al. End to End Learning for Self-Driving Cars, NVIDIA, 2016.
-
-🚀 Future Work
-Integrate reinforcement learning for adaptive driving.
-
-Implement sensor fusion (camera + lidar/radar).
-
-Expand dataset for complex road scenarios.
+    End to End Learning for Self-Driving Cars, NVIDIA, 2016.
+    
+🚀 Future Work :
+              Integrate reinforcement learning for adaptive driving.Implement sensor fusion (camera + radar).Expand dataset for complex       road scenarios.
