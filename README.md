@@ -1,4 +1,4 @@
-End-to-End Self-Driving Car Model 🚗
+End-to-End Self-Driving Car Model 
 
 This project implements an end-to-end deep learning model that predicts steering commands using computer vision from multiple camera feeds (front, left, right). Inspired by NVIDIA's paper: “End to End Learning for Self-Driving Cars”.
 
